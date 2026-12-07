@@ -32,11 +32,11 @@ Start in monitor mode: Wiqa logs what it would have stopped and blocks nothing u
 
 | Group | Attacks |
 |---|---|
-| Injection | SQL and NoSQL (MongoDB) injection, shell commands, path traversal, XSS, ReDoS, second-order injection* |
-| Access | IDOR, brute force on login, CSRF, mass assignment*, open redirect* |
+| Injection | SQL and NoSQL (MongoDB) injection, shell commands, path traversal, XSS, ReDoS, second-order injection |
+| Access | IDOR, brute force on login, CSRF, mass assignment, open redirect |
 | Server | SSRF, malicious uploads (judged by the file's real content, not its name) |
 
-\* In the Node library today; coming to Python next.
+Both libraries run the same checks in the same Rust engine, so they give the same answer for the same input.
 
 Every finding says what happened, where, and how to fix it in your code.
 
