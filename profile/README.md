@@ -13,6 +13,7 @@
   <a href="https://wiqa.shift-agency.net/">Website</a> ·
   <a href="https://pypi.org/project/wiqa/">PyPI</a> ·
   <a href="https://www.npmjs.com/package/wiqa">npm</a> ·
+  <a href="https://packagist.org/packages/wiqa/wiqa">Packagist</a> ·
   <a href="https://wiqa.shift-agency.net/vulnerabilities.html">What it stops</a> ·
   <a href="https://wiqa.shift-agency.net/security.html">Report a flaw</a>
 </p>
@@ -24,6 +25,7 @@
 ```bash
 pip install wiqa      # Python 3.10+: FastAPI, Flask, Django
 npm install wiqa      # Node.js 20+: Express, Fastify, Koa, Hono, NestJS, Next.js
+composer require wiqa/wiqa   # PHP 8.2+: Laravel, Symfony, Slim, WordPress, plain PHP
 ```
 
 Start in monitor mode: Wiqa logs what it would have stopped and blocks nothing until you switch blocking on.
@@ -36,7 +38,7 @@ Start in monitor mode: Wiqa logs what it would have stopped and blocks nothing u
 | Access | IDOR, brute force on login, CSRF, mass assignment, open redirect |
 | Server | SSRF, malicious uploads (judged by the file's real content, not its name) |
 
-Both libraries run the same checks in the same Rust engine, so they give the same answer for the same input.
+Python and Node run the same Rust engine, so they give the same answer for the same input. The PHP library follows the same rules, written in PHP, so there is no extension to install. What each one does not cover is listed in its README.
 
 Every finding says what happened, where, and how to fix it in your code.
 
@@ -46,6 +48,7 @@ Every finding says what happened, where, and how to fix it in your code.
 |---|---|
 | [wiqa-python](https://github.com/wiqa-dev/wiqa-python) | The Python library |
 | [wiqa-node](https://github.com/wiqa-dev/wiqa-node) | The Node.js library |
+| [wiqa-php](https://github.com/wiqa-dev/wiqa-php) | The PHP library |
 | [wiqa-engine](https://github.com/wiqa-dev/wiqa-engine) | The detection engine in Rust, built to WebAssembly and to a native library |
 
 ---
